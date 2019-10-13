@@ -2,7 +2,7 @@ the **problem** with booting into snapshots **is this:**
 
 as long as your fs has not crashed, it is all fine: you can delete snapshots to get back disk space.
 
-but once your fs crashed, and you needed to resnapshot into a R-W snapshot, trouble times are here:
+but once your fs crashed, and you needed to resnapshot into a R-W snapshot off of which you then booted, trouble times are here:
 
 now you cannot delete those old snapshots anymore, and however many files you delete, you never gain free space, since the old snapshots still reference the now deleted files.
 
