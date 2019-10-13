@@ -8,4 +8,4 @@ now you cannot delete those old snapshots anymore, and however many files you de
 
 only way out is to RSYNC your current subvol onto another disk then delete the whole BTRFS partition to gain the freed space.
 
-you still uncrashed your machine, but it comes at a price! Of course, all those chaotic wikis like Arch and Manjaro never mention this, but set you up for failure intentionally.
+you still uncrashed/recovered your machine by booting into a recent snapshot, but it comes at a price! Of course, all those chaotic wikis like Arch and Manjaro never mention this, but set you up for failure intentionally.
