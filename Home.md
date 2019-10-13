@@ -1,4 +1,4 @@
-the problem with booting into snapshots is this:
+the **problem** with booting into snapshots **is this:**
 
 as long as your fs has not crashed, it is all fine: you can delete snapshots to get back disk space.
 
